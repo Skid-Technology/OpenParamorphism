@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+out/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+*.BACKUP
+*.obf.jar
+out.jar
+*-out.jar
