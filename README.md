@@ -1,10 +1,4 @@
-<h1 align="center">NEW LINKS - SKID SOLUTIONS GIT</h1>
-<h2 align="center">
-  All repositories: <a href="https://git.skidsolutions.xyz/Skid-Technology">https://git.skidsolutions.xyz/Skid-Technology</a><br>
-  This repository: <a href="https://git.skidsolutions.xyz/Skid-Technology/OpenParamorphism">https://git.skidsolutions.xyz/Skid-Technology/OpenParamorphism</a>
-</h2>
-
-<hr>
+https://skid.solutions/
 
 <p align="center">
   <img src="assets/ss.png" alt="Skid Solutions Banner" width="350" />
